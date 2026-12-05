@@ -316,4 +316,4 @@ if recipe_url and recipe_url.strip() != "":
     st.markdown(f'<div style="font-size: 0.9rem; color: #d4a373; margin-bottom: 17px;">{link_html}</div>', unsafe_allow_html=True)
 
 st.caption("©2026 [やっぱり猫が大好き](https://note.com/otz5099/) | Sound by [OtoLogic](https://otologic.jp/) (CC BY 4.0)")
-st.caption("[AI Recipe Generator](https://gemini.google.com/gem/1xwL8d-56B3SF-KxoIm--vC6wKjSM542i?usp=sharing)")
+st.caption("[AI Recipe Generator](https://gemini.google.com/customize/skills/d/1xwL8d-56B3SF-KxoIm--vC6wKjSM542i?usp=sharing)")
